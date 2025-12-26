@@ -1,0 +1,47 @@
+// tsconfig.json
+{
+  "compilerOptions": {
+    /* Base Options: Fundamentos de la compilación */
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "target": "ESNext",
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "moduleDetection": "force",
+    "isolatedModules": true,
+
+    /* Strictness: Nuestra primera línea de defensa para la calidad del código */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "checkJs": true,
+
+    /* Bundled projects: Configuración para el ecosistema Next.js */
+    "lib": ["dom", "dom.iterable", "ESNext"],
+    "noEmit": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "plugins": [{ "name": "next" }],
+    "incremental": true,
+
+    /* Path Aliases: SSoT para las rutas de importación */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  /**
+   * MEJORA: Se refina el array `include` para alinearse con las mejores
+   * prácticas de Next.js, asegurando que todos los archivos fuente relevantes
+   * (incluyendo los de la raíz) sean parte del programa. Esto resuelve el
+   * error de "fichero no encontrado" para los archivos de Sentry.
+   */
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  /**
+   * MEJORA: Se añade el array `exclude`. Esta es la solución de élite para
+   * instruir a TypeScript que ignore el directorio `node_modules`, resolviendo
+   * de forma robusta el error TS1046 proveniente de la dependencia `next-intl`.
+   */
+  "exclude": ["node_modules"]
+}
+// tsconfig.json

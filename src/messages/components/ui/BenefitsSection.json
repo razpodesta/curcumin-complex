@@ -1,0 +1,102 @@
+{
+  "it-IT": {
+    "mainTitle": "Benefici Chiave per il Tuo Benessere",
+    "benefits": [
+      {
+        "iconName": "energy",
+        "title": "Supporto Energetico",
+        "description": "Ingredienti noti per aiutare a mantenere alti livelli di energia durante la giornata."
+      },
+      {
+        "iconName": "metabolism",
+        "title": "Equilibrio Metabolico",
+        "description": "Una formula progettata per supportare un metabolismo sano e funzionale."
+      },
+      {
+        "iconName": "mood",
+        "title": "Benessere Emotivo",
+        "description": "Componenti che contribuiscono a un umore equilibrato e a ridurre la fame nervosa."
+      },
+      {
+        "iconName": "natural",
+        "title": "100% Naturale",
+        "description": "Una composizione basata su ingredienti puri, senza additivi artificiali."
+      }
+    ]
+  },
+  "en-US": {
+    "mainTitle": "Key Benefits for Your Well-being",
+    "benefits": [
+      {
+        "iconName": "energy",
+        "title": "Energy Support",
+        "description": "Ingredients known to help maintain high energy levels throughout the day."
+      },
+      {
+        "iconName": "metabolism",
+        "title": "Metabolic Balance",
+        "description": "A formula designed to support a healthy and functional metabolism."
+      },
+      {
+        "iconName": "mood",
+        "title": "Emotional Well-being",
+        "description": "Components that contribute to a balanced mood and reduce stress-related eating."
+      },
+      {
+        "iconName": "natural",
+        "title": "100% Natural",
+        "description": "A composition based on pure ingredients, with no artificial additives."
+      }
+    ]
+  },
+  "es-ES": {
+    "mainTitle": "Beneficios Clave para Tu Bienestar",
+    "benefits": [
+      {
+        "iconName": "energy",
+        "title": "Soporte Energético",
+        "description": "Ingredientes conocidos por ayudar a mantener altos niveles de energía durante el día."
+      },
+      {
+        "iconName": "metabolism",
+        "title": "Equilibrio Metabólico",
+        "description": "Una fórmula diseñada para apoyar un metabolismo sano y funcional."
+      },
+      {
+        "iconName": "mood",
+        "title": "Bienestar Emocional",
+        "description": "Componentes que contribuyen a un humor equilibrado y a reducir el hambre nerviosa."
+      },
+      {
+        "iconName": "natural",
+        "title": "100% Natural",
+        "description": "Una composición basada en ingredientes puros, sin aditivos artificiales."
+      }
+    ]
+  },
+  "pt-BR": {
+    "mainTitle": "Benefícios Chave para o Seu Bem-estar",
+    "benefits": [
+      {
+        "iconName": "energy",
+        "title": "Suporte Energético",
+        "description": "Ingredientes conhecidos por ajudar a manter altos níveis de energia durante o dia."
+      },
+      {
+        "iconName": "metabolism",
+        "title": "Equilíbrio Metabólico",
+        "description": "Uma fórmula projetada para apoiar um metabolismo saudável e funcional."
+      },
+      {
+        "iconName": "mood",
+        "title": "Bem-estar Emocional",
+        "description": "Componentes que contribuem para um humor equilibrado e reduzem a fome por estresse."
+      },
+      {
+        "iconName": "natural",
+        "title": "100% Natural",
+        "description": "Uma composição baseada em ingredientes puros, sem aditivos artificiais."
+      }
+    ]
+  }
+}

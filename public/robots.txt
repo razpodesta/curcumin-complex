@@ -1,0 +1,18 @@
+// public/robots.txt
+# =====================================================================
+# Arquivo de Regras para Robôs de Busca (SSoT)
+# Projeto: Curcumin Spirulina Hub v2.1.0
+# Gerado por: L.I.A. Legacy
+# =====================================================================
+
+# Permitir que todos os robôs de busca acessem todo o site.
+User-agent: *
+Allow: /
+
+# Desabilitar o acesso a caminhos internos do Next.js (boa prática de segurança).
+Disallow: /_next/
+
+# Localização canónica do mapa do site (sitemap).
+# A URL deve ser a URL absoluta final do site em produção.
+Sitemap: https://www.nossodominio.com/sitemap.xml
+// public/robots.txt

@@ -1,0 +1,67 @@
+
+{
+  "it-IT": {
+    "problem": {
+      "title": "Perché a Volte Ci Sentiamo Senza Energia?",
+      "paragraph1": "Con il passare del tempo e lo stress della vita moderna, è comune sentire che il nostro metabolismo non risponde più come una volta. <strong>Stanchezza, gonfiore</strong> e una sensazione generale di affaticamento possono diventare la norma.",
+      "paragraph2": "Questo non è un fallimento personale, ma spesso il risultato di un sistema che necessita di un supporto nutrizionale mirato."
+    },
+    "solution": {
+      "title": "La Risposta della Scienza: Ingredienti Sinergici",
+      "paragraph1": "La ricerca moderna sta confermando la saggezza delle tradizioni antiche. Ingredienti come la <strong>Curcuma</strong> sono stati oggetto di numerosi studi per le loro potenti proprietà antiossidanti.",
+      "quote": "La Piperina, un estratto del pepe nero, ha dimostrato di aumentare significativamente la biodisponibilità della Curcumina, potenziandone l'efficacia.",
+      "sourceLink": "Leggi lo studio",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664031/",
+      "paragraph2": "Non si tratta di un singolo 'ingrediente magico', ma di una <em>formula intelligente</em> in cui ogni componente lavora in armonia per supportare il benessere generale del corpo."
+    },
+    "imageAlt": "Composizione di ingredienti naturali come curcuma, spirulina e pepe nero."
+  },
+  "en-US": {
+    "problem": {
+      "title": "Why Do We Sometimes Feel Lacking in Energy?",
+      "paragraph1": "With the passage of time and the stress of modern life, it's common to feel that our metabolism no longer responds as it used to. <strong>Tiredness, bloating</strong>, and a general feeling of fatigue can become the norm.",
+      "paragraph2": "This is not a personal failure, but often the result of a system that needs targeted nutritional support."
+    },
+    "solution": {
+      "title": "The Scientific Answer: Synergistic Ingredients",
+      "paragraph1": "Modern research is confirming the wisdom of ancient traditions. Ingredients like <strong>Turmeric</strong> have been the subject of numerous studies for their potent antioxidant properties.",
+      "quote": "Piperine, an extract from black pepper, has been shown to significantly increase the bioavailability of Curcumin, enhancing its effectiveness.",
+      "sourceLink": "Read the study",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664031/",
+      "paragraph2": "It's not about a single 'magic ingredient', but an <em>intelligent formula</em> where each component works in harmony to support the body's overall well-being."
+    },
+    "imageAlt": "Composition of natural ingredients such as turmeric, spirulina, and black pepper."
+  },
+  "es-ES": {
+    "problem": {
+      "title": "¿Por Qué a Veces Nos Sentimos Sin Energía?",
+      "paragraph1": "Con el paso del tiempo y el estrés de la vida moderna, es común sentir que nuestro metabolismo ya no responde como antes. El <strong>cansancio, la hinchazón</strong> y una sensación general de fatiga pueden convertirse en la norma.",
+      "paragraph2": "Esto no es un fracaso personal, sino a menudo el resultado de un sistema que necesita un apoyo nutricional específico."
+    },
+    "solution": {
+      "title": "La Respuesta de la Ciencia: Ingredientes Sinérgicos",
+      "paragraph1": "La investigación moderna está confirmando la sabiduría de las tradiciones antiguas. Ingredientes como la <strong>Cúrcuma</strong> han sido objeto de numerosos estudios por sus potentes propiedades antioxidantes.",
+      "quote": "La Piperina, un extracto de la pimienta negra, ha demostrado aumentar significativamente la biodisponibilidad de la Curcumina, potenciando su eficacia.",
+      "sourceLink": "Leer el estudio",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664031/",
+      "paragraph2": "No se trata de un único 'ingrediente mágico', sino de una <em>fórmula inteligente</em> en la que cada componente trabaja en armonía para apoyar el bienestar general del cuerpo."
+    },
+    "imageAlt": "Composición de ingredientes naturales como cúrcuma, espirulina y pimienta negra."
+  },
+  "pt-BR": {
+    "problem": {
+      "title": "Por Que às Vezes Nos Sentimos Sem Energia?",
+      "paragraph1": "Com o passar do tempo e o estresse da vida moderna, é comum sentir que nosso metabolismo não responde mais como antes. <strong>Cansaço, inchaço</strong> e uma sensação geral de fadiga podem se tornar a norma.",
+      "paragraph2": "Isso não é um fracasso pessoal, mas muitas vezes o resultado de um sistema que precisa de um suporte nutricional direcionado."
+    },
+    "solution": {
+      "title": "A Resposta da Ciência: Ingredientes Sinérgicos",
+      "paragraph1": "A pesquisa moderna está confirmando a sabedoria das tradições antigas. Ingredientes como a <strong>Cúrcuma</strong> têm sido objeto de numerosos estudos por suas potentes propriedades antioxidantes.",
+      "quote": "A Piperina, um extrato da pimenta preta, demonstrou aumentar significativamente a biodisponibilidade da Curcumina, potencializando sua eficácia.",
+      "sourceLink": "Leia o estudo",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664031/",
+      "paragraph2": "Não se trata de um único 'ingrediente mágico', mas de uma <em>fórmula inteligente</em> em que cada componente trabalha em harmonia para apoiar o bem-estar geral do corpo."
+    },
+    "imageAlt": "Composição de ingredientes naturais como cúrcuma, espirulina e pimenta preta."
+  }
+}

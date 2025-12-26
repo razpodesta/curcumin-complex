@@ -1,0 +1,87 @@
+
+{
+  "es-ES": {
+    "mainTitle": "Tu Viaje de Bienestar",
+    "subtitle": "Cada fase está diseñada para construir progresivamente tu bienestar, trabajando en armonía con tu cuerpo.",
+    "cycles": [
+      {
+        "duration": "30 Días",
+        "title": "Fase de Adaptación",
+        "description": "El cuerpo comienza a asimilar los nutrientes. Pueden empezar a manifestarse los primeros signos de mayor energía y vitalidad."
+      },
+      {
+        "duration": "90 Días",
+        "title": "Fase de Optimización",
+        "description": "El apoyo al metabolismo está en pleno efecto. Se percibe una mejora del bienestar general y un humor más estable."
+      },
+      {
+        "duration": "150 Días",
+        "title": "Fase de Mantenimiento",
+        "description": "El cuerpo ha alcanzado un nuevo equilibrio. Los beneficios se consolidan, apoyando un estilo de vida sano y activo a largo plazo."
+      }
+    ]
+  },
+  "it-IT": {
+    "mainTitle": "Il Tuo Percorso di Benessere",
+    "subtitle": "Ogni fase è progettata per costruire progressivamente il tuo benessere, lavorando in armonia con il tuo corpo.",
+    "cycles": [
+      {
+        "duration": "30 Giorni",
+        "title": "Fase di Adattamento",
+        "description": "Il corpo inizia ad assimilare i nutrienti. I primi segni di maggiore energia e vitalità possono iniziare a manifestarsi."
+      },
+      {
+        "duration": "90 Giorni",
+        "title": "Fase di Ottimizzazione",
+        "description": "Il supporto al metabolismo è in pieno effetto. Si avverte un miglioramento del benessere generale e un umore più stabile."
+      },
+      {
+        "duration": "150 Giorni",
+        "title": "Fase di Mantenimento",
+        "description": "Il corpo ha raggiunto un nuovo equilibrio. I benefici si consolidano, supportando uno stile di vita sano e attivo a lungo termine."
+      }
+    ]
+  },
+  "en-US": {
+    "mainTitle": "Your Wellness Journey",
+    "subtitle": "Each phase is designed to progressively build your well-being, working in harmony with your body.",
+    "cycles": [
+      {
+        "duration": "30 Days",
+        "title": "Adaptation Phase",
+        "description": "The body begins to assimilate the nutrients. The first signs of increased energy and vitality may begin to appear."
+      },
+      {
+        "duration": "90 Days",
+        "title": "Optimization Phase",
+        "description": "Metabolic support is in full effect. An improvement in general well-being and a more stable mood are noticeable."
+      },
+      {
+        "duration": "150 Days",
+        "title": "Maintenance Phase",
+        "description": "The body has reached a new equilibrium. The benefits are consolidated, supporting a healthy and active lifestyle in the long term."
+      }
+    ]
+  },
+  "pt-BR": {
+    "mainTitle": "Sua Jornada de Bem-estar",
+    "subtitle": "Cada fase é projetada para construir progressivamente seu bem-estar, trabalhando em harmonia com seu corpo.",
+    "cycles": [
+      {
+        "duration": "30 Dias",
+        "title": "Fase de Adaptação",
+        "description": "O corpo começa a assimilar os nutrientes. Os primeiros sinais de mais energia e vitalidade podem começar a se manifestar."
+      },
+      {
+        "duration": "90 Dias",
+        "title": "Fase de Otimização",
+        "description": "O suporte ao metabolismo está em pleno efeito. Sente-se uma melhoria no bem-estar geral e um humor mais estável."
+      },
+      {
+        "duration": "150 Dias",
+        "title": "Fase de Manutenção",
+        "description": "O corpo atingiu um novo equilíbrio. Os benefícios se consolidam, apoiando um estilo de vida saudável e ativo a longo prazo."
+      }
+    ]
+  }
+}
